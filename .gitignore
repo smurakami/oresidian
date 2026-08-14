@@ -1,0 +1,15 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+src-tauri/target/
+.DS_Store
+*.log
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Application-local state (may contain an absolute vault path)
+.oresidian/
